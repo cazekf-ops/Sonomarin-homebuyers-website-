@@ -4,12 +4,45 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About Us | Sonomarin Home Buyers</title>
-<meta name="description" content="Meet Evan Fowler and Alex Stagnaro, the two people behind Sonomarin Home Buyers, a Sonoma and Marin County cash home-buying company.">
+<meta name="description" content="Meet Evan Fowler and Alex Stagnaro, the two local, licensed people behind Sonomarin Home Buyers, a Sonoma and Marin County cash home-buying company.">
+<meta property="og:title" content="About Us | Sonomarin Home Buyers">
+<meta property="og:description" content="Meet Evan and Alex, the two local, licensed people behind Sonomarin Home Buyers.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sonomarinhomebuyers.com/about-us">
 <link rel="canonical" href="https://www.sonomarinhomebuyers.com/about-us">
 <link rel="icon" type="image/png" href="/images/favicon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/site.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Sonomarin Home Buyers",
+  "description": "Local cash home buyers in Sonoma and Marin County, California, run by Evan Fowler and Alex Stagnaro.",
+  "url": "https://www.sonomarinhomebuyers.com",
+  "telephone": "+17073900399",
+  "email": "contact@sonomarinhomebuyers.com",
+  "areaServed": [
+    "Sonoma County, CA",
+    "Marin County, CA"
+  ],
+  "founder": [
+    {
+      "@type": "Person",
+      "name": "Evan Fowler",
+      "jobTitle": "Licensed Real Estate Agent and Mortgage Loan Originator"
+    },
+    {
+      "@type": "Person",
+      "name": "Alex Stagnaro",
+      "jobTitle": "Licensed Real Estate Agent"
+    }
+  ]
+}
+</script>
+
 <style>
   .about-hero{ max-width:64ch; margin-top:20px; }
   .about-hero h1{ font-size:36px; font-weight:500; line-height:1.2; margin:0 0 16px; }
@@ -28,10 +61,25 @@
   .bio-text .role{ font-family:'Jost',sans-serif; font-size:14px; color:var(--muted); margin:0 0 16px; }
   .bio-text p{ font-size:17px; margin:0 0 14px; }
 
+  .about-section{ margin-top:64px; max-width:66ch; }
+  .link-list{ columns:2; column-gap:28px; max-width:640px; margin-top:8px; }
+  .link-list a{ display:block; padding:9px 0; border-top:1px solid var(--rule); text-decoration:none; color:var(--ink); font-size:15.5px; break-inside:avoid; }
+
+  .cta-card{ background:var(--blue); color:#fff; border-radius:2px; padding:28px; max-width:520px; margin-top:20px; }
+  .cta-card h2{ color:#fff; font-size:20px; font-weight:500; margin:0 0 6px; }
+  .cta-card p{ color:#cfe0ee; margin:0 0 16px; font-size:15.5px; }
+  .cta-card input{
+    width:100%; padding:10px 12px; margin-bottom:12px; border:1px solid rgba(255,255,255,.3);
+    border-radius:2px; font-family:'Source Serif 4', serif; font-size:14.5px; background:rgba(255,255,255,.08); color:#fff;
+  }
+  .cta-card input::placeholder{ color:rgba(255,255,255,.55); }
+  .cta-card .disclaimer{ font-size:12px; color:#cfe0ee; margin:8px 0 0; }
+
   @media (max-width:700px){
     .bio, .bio.reverse{ grid-template-columns:1fr; }
     .bio.reverse .bio-photo{ order:0; }
     .bio-photo img{ width:160px; height:160px; }
+    .link-list{ columns:1; }
   }
 </style>
 </head>
@@ -52,7 +100,7 @@
 
   <div class="about-hero">
     <h1>Meet Evan &amp; Alex</h1>
-    <p class="lede">Sonomarin Home Buyers is run by two local guys with almost 50 years of combined experience in Bay Area real estate &mdash; not a call center reading from a script. Here's a bit about each of us.</p>
+    <p class="lede">Sonomarin Home Buyers is run by two local guys with almost 50 years of combined experience in Bay Area real estate, not a call center reading from a script. Here's a bit about each of us.</p>
   </div>
 
   <div class="bio" style="margin-top:56px;">
@@ -78,6 +126,63 @@
       <p>Evan is a licensed agent and mortgage loan originator who feels he is best able to serve his community through his work with Sonomarin Home Buyers, where he can put on his creative thinking cap and problem solve real estate situations for people who are in true need. He is also passionate about youth sports and volunteers his time coaching kids soccer, mountain biking and climbing.</p>
     </div>
   </div>
+
+  <section class="about-section">
+    <h2>How We Work With Homeowners</h2>
+    <p>Selling a house for cash is a big decision, and you should know what to expect from the people on the other end. Here's how we run things:</p>
+    <ul class="divided-list">
+      <li><strong>You talk to us.</strong> When you call (707) 390-0399 or send the form, you reach Evan or Alex, not a lead-routing service.</li>
+      <li><strong>We walk every property.</strong> We don't make sight-unseen lowball offers. We look at your home, then give you a written offer.</li>
+      <li><strong>You get a number within 24 hours.</strong> No obligation and no pressure. You can say no.</li>
+      <li><strong>No fees, no commissions.</strong> We cover closing costs, so the offer is what you take home.</li>
+      <li><strong>We'll tell you when we're not the right buyer.</strong> If listing on the MLS would get you significantly more and you have time to wait, we'll say so.</li>
+    </ul>
+    <p style="margin-top:16px;">You can read more about how this compares with a traditional sale on our <a href="/why-us.html">Why Us</a> page.</p>
+  </section>
+
+  <section class="about-section">
+    <h2>Licensed and Upfront</h2>
+    <p>We both hold California real estate licenses, and our license numbers are listed above and in the footer of every page. You can look up any California licensee on the Department of Real Estate's website. If you have a question about how we're set up or who does what, just ask.</p>
+  </section>
+
+  <section class="about-section">
+    <h2>Where We Buy</h2>
+    <p>We buy houses across Sonoma and Marin County. Click your area to see what we look at when we make an offer there.</p>
+    <div class="link-list">
+      <a href="/sell-my-house-fast-santa-rosa.html">Santa Rosa</a>
+      <a href="/sell-my-house-fast-petaluma.html">Petaluma</a>
+      <a href="/sell-my-house-fast-rohnert-park.html">Rohnert Park</a>
+      <a href="/sell-my-house-fast-healdsburg.html">Healdsburg</a>
+      <a href="/sell-my-house-fast-sebastopol.html">Sebastopol</a>
+      <a href="/sell-my-house-fast-sonoma.html">Sonoma</a>
+      <a href="/sell-my-house-fast-cloverdale.html">Cloverdale</a>
+      <a href="/sell-my-house-fast-windsor.html">Windsor</a>
+      <a href="/sell-my-house-fast-west-sonoma-county.html">West Sonoma County</a>
+      <a href="/sell-my-house-fast-novato.html">Novato</a>
+      <a href="/sell-my-house-fast-san-rafael.html">San Rafael</a>
+      <a href="/sell-my-house-fast-mill-valley.html">Mill Valley</a>
+      <a href="/sell-my-house-fast-san-anselmo.html">San Anselmo</a>
+      <a href="/sell-my-house-fast-fairfax.html">Fairfax</a>
+      <a href="/sell-my-house-fast-corte-madera.html">Corte Madera</a>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <div class="cta-card">
+      <form action="https://formspree.io/f/mojrkwal" method="POST">
+        <h2>Talk to Us About Your House</h2>
+        <p>Tell us a little about the property and we'll get back to you within 24 hours.</p>
+        <input type="hidden" name="_subject" value="New Lead — About Us — Sonomarin Home Buyers">
+        <input type="hidden" name="Lead Source" value="About Us Page — Form">
+        <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off">
+        <input type="text" name="Name" placeholder="Your name" required>
+        <input type="text" name="Property Address" placeholder="Property address" required>
+        <input type="tel" name="Phone" placeholder="Phone number" required>
+        <button class="btn" type="submit" style="width:100%;">Get My Free Cash Offer &rarr;</button>
+        <p class="disclaimer">No obligation. No pressure. We respond within 24 hours.</p>
+      </form>
+    </div>
+  </section>
 
 </main>
 
